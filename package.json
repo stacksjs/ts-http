@@ -66,8 +66,8 @@
     "zip:darwin-arm64": "zip -j bin/httx-darwin-arm64.zip bin/httx-darwin-arm64"
   },
   "dependencies": {
-    "@stacksjs/stx": "^0.2.82",
-    "stx-router": "^0.2.82",
+    "@stacksjs/stx": "^0.2.1087",
+    "stx-router": "^0.2.1087",
     "ts-broadcasting": "^0.0.5",
     "ts-error-handling": "^0.1.0"
   },
@@ -85,6 +85,11 @@
     "commit-msg": "bunx gitlint --edit .git/COMMIT_EDITMSG"
   },
   "overrides": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "@stacksjs/stx": "0.2.1087",
+    "bun-plugin-stx": "0.2.1087",
+    "stx-router": "0.2.1087",
+    "@stacksjs/sanitizer": "0.2.1087",
+    "@stacksjs/desktop": "0.2.1087"
   }
 }
